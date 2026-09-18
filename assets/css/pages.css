@@ -1,14 +1,14 @@
 /* =========================================================================
-   pages.css — páginas internas da APSS
+   pages.css — páginas internas da LCA
    Escrito sobre os mesmos tokens e componentes da página principal.
    Regra da folha: nenhum !important. Se precisar de um, o problema
    está na marcação, não aqui.
    ========================================================================= */
 
 /* Container de rota ------------------------------------------------------ */
-.apss-route-page { display: none; }
-.apss-route-page.is-active { display: block; }
-.apss-home-page.is-hidden { display: none; }
+.lca-route-page { display: none; }
+.lca-route-page.is-active { display: block; }
+.lca-home-page.is-hidden { display: none; }
 
 /* Hero das páginas internas: mesma estrutura do hero da home, com altura
    menor porque não é a primeira impressão do site. --------------------- */
@@ -83,7 +83,7 @@
    Escala dos textos descritivos
    ========================================================================= */
 /* precisa de !important: a home marca o mesmo par com !important e as
-   páginas internas herdam a classe .apss-home dos componentes dela */
+   páginas internas herdam a classe .lca-home dos componentes dela */
 .page-main .care-visual .hero-proof strong { font-size: 1rem !important; line-height: 1.32; }
 .page-main .care-visual .hero-proof small { font-size: .88rem !important; line-height: 1.5; }
 .profile-list li { font-size: 1rem; line-height: 1.66; }
@@ -117,7 +117,7 @@
     radial-gradient(circle, rgba(22, 116, 209, .16) 1.2px, rgba(0, 0, 0, 0) 1.3px),
     linear-gradient(90deg, rgba(255, 255, 255, .985) 0%, rgba(255, 255, 255, .95) 38%,
                     rgba(255, 255, 255, .8) 62%, rgba(22, 116, 209, .08) 100%),
-    url("../images/hero/apss-hero-bg-v2.webp");
+    url("../images/hero/lca-hero-bg-v2.webp");
   background-size: 26px 26px, cover, cover;
   background-position: 0 0, 50% 50%, 50% 50%;
   opacity: 1;
@@ -192,9 +192,9 @@
 /* =========================================================================
    Sistema de cor por operadora
    As páginas de operadora não recebem um acento: elas trocam a paleta.
-   Os tokens --care-* e --apss-* são redefinidos dentro de .op-page, então
+   Os tokens --care-* e --lca-* são redefinidos dentro de .op-page, então
    todo componente que já usava essas variáveis muda junto, sem duplicação.
-   Cabeçalho e rodapé ficam fora do escopo e seguem APSS.
+   Cabeçalho e rodapé ficam fora do escopo e seguem LCA.
    ========================================================================= */
 .op-amil {
   --op: #3018f0;
@@ -299,13 +299,13 @@
   --care-line: rgba(var(--op-rgb), .16);
   --care-shadow: 0 24px 70px rgba(var(--op-rgb), .16);
   --care-shadow-soft: 0 16px 45px rgba(var(--op-rgb), .12);
-  --apss-navy: var(--op-deep);
-  --apss-navy-strong: var(--op-deep);
-  --apss-blue: var(--op);
-  --apss-blue-strong: var(--op-ink);
-  --apss-aqua: var(--op-2);
-  --apss-gold: var(--op-2);
-  --apss-ink: var(--op-deep);
+  --lca-navy: var(--op-deep);
+  --lca-navy-strong: var(--op-deep);
+  --lca-blue: var(--op);
+  --lca-blue-strong: var(--op-ink);
+  --lca-aqua: var(--op-2);
+  --lca-gold: var(--op-2);
+  --lca-ink: var(--op-deep);
   --vr-navy: var(--op-deep);
   --vr-navy-deep: var(--op-deep);
   --vr-blue: var(--op);
@@ -313,7 +313,7 @@
   --vr-aqua: var(--op-2);
   --vr-gold: var(--op-2);
   --vr-ink: var(--op-deep);
-  --apss-gradient-brand:
+  --lca-gradient-brand:
     radial-gradient(circle at 8% 0%, rgba(var(--op-rgb), .5) 0, transparent 32%),
     radial-gradient(circle at 100% 100%, rgba(var(--op-rgb), .34) 0, transparent 34%),
     linear-gradient(135deg, var(--op-deep) 0%, var(--op-mid) 54%, var(--op-ink) 100%);
@@ -431,5 +431,5 @@
     radial-gradient(circle, rgba(var(--op-rgb), .16) 1.2px, rgba(0, 0, 0, 0) 1.3px),
     linear-gradient(90deg, rgba(255, 255, 255, .985) 0%, rgba(255, 255, 255, .95) 38%,
                     rgba(255, 255, 255, .8) 62%, rgba(var(--op-rgb), .08) 100%),
-    url("../images/hero/apss-hero-bg-v2.webp");
+    url("../images/hero/lca-hero-bg-v2.webp");
 }

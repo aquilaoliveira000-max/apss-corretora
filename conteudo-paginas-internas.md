@@ -1,4 +1,4 @@
-# Conteúdo das 10 páginas internas — APSS Corretora
+# Conteúdo das 10 páginas internas — LCA Corretora
 
 Texto preservado do `index.html` original antes da remoção da marcação antiga.
 Serve de fonte para a reconstrução no padrão da página principal.
@@ -14,7 +14,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *eyebrow:* Plano de saúde empresarial
 - *kicker:* Escolha com contexto. Continue com suporte.
 - **H1:** Um plano que funciona para as pessoas sem complicar o RH.
-- A APSS compara rede, custo, regras e operação para encontrar uma solução coerente com a empresa — e continua presente depois da implantação.
+- A LCA compara rede, custo, regras e operação para encontrar uma solução coerente com a empresa — e continua presente depois da implantação.
 - Comparação explicada. Implantação acompanhada. Pós-venda que não desaparece.
 
 ### Dobra: `section`
@@ -38,20 +38,20 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 
 - *eyebrow:* Comparação sem atalhos
 - *kicker:* Preço sozinho não conta a história
-- **H2:** O que a APSS coloca lado a lado
+- **H2:** O que a LCA coloca lado a lado
 - Preço isolado engana. A análise considera o que realmente muda a experiência de uso e a operação do contrato.
 - **H3:** Rede hospitalar e laboratorial por região
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Abrangência, acomodação e reembolso
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Coparticipação e regras de utilização
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Carências, elegibilidade e inclusão de dependentes
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Movimentações, faturamento e canais de atendimento
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Critérios de reajuste e renovação
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 
 ### Dobra: `section service-process`
 
@@ -60,7 +60,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Três momentos. Uma conversa que continua.
 - **H3:** Você conta o cenário
 - Com poucos dados, o consultor já consegue organizar a primeira comparação. Informações adicionais são solicitadas somente quando necessárias.
-- **H3:** A APSS organiza as opções
+- **H3:** A LCA organiza as opções
 - Rede, regras, custo e condições são colocados lado a lado em linguagem direta.
 - **H3:** O suporte não desaparece
 - Implantação, utilização, dúvidas e renovação seguem com uma pessoa de referência.
@@ -75,12 +75,12 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - Pode haver redução, isenção ou aproveitamento, conforme o contrato atual, o novo produto e as regras aplicáveis. A análise é feita antes da proposta.
 - Sim. O acompanhamento inclui orientação sobre movimentações, dúvidas, renovação e demandas do contrato dentro do escopo combinado.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -120,19 +120,19 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *eyebrow:* Comparação sem atalhos
 - *kicker:* Preço sozinho não conta a história
 - **H2:** Pontos que merecem atenção
-- A decisão não deve se resumir à mensalidade. A APSS traduz as diferenças que influenciam o acesso e a previsibilidade.
+- A decisão não deve se resumir à mensalidade. A LCA traduz as diferenças que influenciam o acesso e a previsibilidade.
 - **H3:** Hospitais, clínicas e laboratórios próximos
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Abrangência geográfica
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Acomodação e coparticipação
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Faixas etárias e reajustes
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Carências e declaração de saúde
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Canais de atendimento e autorização
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 
 ### Dobra: `section service-process`
 
@@ -141,7 +141,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Três momentos. Uma conversa que continua.
 - **H3:** Você conta o cenário
 - Essas informações ajudam a eliminar opções inadequadas antes de entrar em detalhes de proposta.
-- **H3:** A APSS organiza as opções
+- **H3:** A LCA organiza as opções
 - Rede, regras, custo e condições são colocados lado a lado em linguagem direta.
 - **H3:** O suporte não desaparece
 - Implantação, utilização, dúvidas e renovação seguem com uma pessoa de referência.
@@ -156,12 +156,12 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - Dependendo do caso, pode haver portabilidade, redução ou isenção de carências. A possibilidade é verificada antes da proposta.
 - Sim. A análise e o acompanhamento podem ocorrer por WhatsApp e videochamada, respeitando a disponibilidade de produtos na região.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -203,17 +203,17 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** O que comparar antes de contratar
 - Coberturas podem parecer iguais no resumo, mas rede e regras de utilização mudam bastante entre produtos.
 - **H3:** Dentistas e clínicas por região
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Cobertura contratual e exclusões
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Urgência e emergência
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Prazos e carências
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Inclusão de dependentes
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Movimentação e faturamento empresarial
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 
 ### Dobra: `section service-process`
 
@@ -222,7 +222,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Três momentos. Uma conversa que continua.
 - **H3:** Você conta o cenário
 - Uma conversa curta já permite selecionar as alternativas que fazem sentido.
-- **H3:** A APSS organiza as opções
+- **H3:** A LCA organiza as opções
 - Rede, regras, custo e condições são colocados lado a lado em linguagem direta.
 - **H3:** O suporte não desaparece
 - Implantação, utilização, dúvidas e renovação seguem com uma pessoa de referência.
@@ -233,16 +233,16 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *kicker:* Entenda antes de decidir
 - **H2:** Dúvidas específicas sobre plano odontológico.
 - As condições finais são sempre as da proposta e do contrato vigente.
-- As regras variam entre operadoras e produtos. A APSS verifica a elegibilidade conforme CNPJ, região e composição do grupo.
+- As regras variam entre operadoras e produtos. A LCA verifica a elegibilidade conforme CNPJ, região e composição do grupo.
 - Não necessariamente. A cobertura depende do produto contratado e deve ser conferida na proposta e no contrato.
 - Muitos produtos permitem dependentes, mas grau de parentesco, prazos e documentação variam. Isso é confirmado antes da contratação.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -257,7 +257,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *eyebrow:* Seguro de vida em grupo
 - *kicker:* Escolha com contexto. Continue com suporte.
 - **H1:** Proteção para pessoas-chave com cobertura compreendida.
-- A APSS ajuda a estruturar capitais, coberturas, elegibilidade e operação para que a apólice faça sentido no papel e na prática.
+- A LCA ajuda a estruturar capitais, coberturas, elegibilidade e operação para que a apólice faça sentido no papel e na prática.
 - Proteção desenhada com clareza, sem depender de uma lista confusa de coberturas.
 
 ### Dobra: `section`
@@ -284,17 +284,17 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Itens que precisam ser lidos em conjunto
 - O valor do prêmio é só uma parte. Capital, eventos cobertos e regras de aceitação determinam a utilidade da apólice.
 - **H3:** Capitais segurados
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Coberturas e exclusões
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Critérios de elegibilidade
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Declaração de saúde quando aplicável
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Assistências previstas
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Movimentação e orientação em sinistro
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 
 ### Dobra: `section service-process`
 
@@ -302,8 +302,8 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *kicker:* Simples para você. Organizado por trás.
 - **H2:** Três momentos. Uma conversa que continua.
 - **H3:** Você conta o cenário
-- A APSS orienta quais informações são necessárias conforme o perfil do grupo e a cotação desejada.
-- **H3:** A APSS organiza as opções
+- A LCA orienta quais informações são necessárias conforme o perfil do grupo e a cotação desejada.
+- **H3:** A LCA organiza as opções
 - Rede, regras, custo e condições são colocados lado a lado em linguagem direta.
 - **H3:** O suporte não desaparece
 - Implantação, utilização, dúvidas e renovação seguem com uma pessoa de referência.
@@ -316,14 +316,14 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - As condições finais são sempre as da proposta e do contrato vigente.
 - Depende da atividade, da convenção coletiva e de outras obrigações aplicáveis. A empresa deve verificar o seu enquadramento com apoio jurídico ou contábil quando necessário.
 - Não necessariamente. O desenho pode variar conforme produto, critérios objetivos e regras aceitas pela seguradora.
-- A APSS orienta o fluxo documental e o contato com a seguradora dentro do escopo de atendimento, sem substituir a análise contratual do sinistro.
+- A LCA orienta o fluxo documental e o contato com a seguradora dentro do escopo de atendimento, sem substituir a análise contratual do sinistro.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -338,7 +338,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *eyebrow:* Benefícios corporativos
 - *kicker:* Escolha com contexto. Continue com suporte.
 - **H1:** Menos fornecedores soltos. Mais clareza para o RH.
-- A APSS ajuda a organizar saúde, odonto, vida e benefícios relacionados em uma visão mais coerente para a empresa.
+- A LCA ajuda a organizar saúde, odonto, vida e benefícios relacionados em uma visão mais coerente para a empresa.
 - Uma estratégia de benefícios que cabe na operação e é compreendida pela equipe.
 
 ### Dobra: `section`
@@ -365,17 +365,17 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Critérios para montar um pacote coerente
 - Adicionar produtos não resolve sozinho. É preciso entender adesão, uso, orçamento e esforço administrativo.
 - **H3:** Perfil e localização da equipe
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Orçamento total e participação do colaborador
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Benefícios atuais e sobreposições
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Regras de elegibilidade
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Canais e experiência de atendimento
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Operação mensal do RH
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 
 ### Dobra: `section service-process`
 
@@ -384,7 +384,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Três momentos. Uma conversa que continua.
 - **H3:** Você conta o cenário
 - Não é necessário ter um projeto pronto. O diagnóstico pode começar pelos problemas mais frequentes.
-- **H3:** A APSS organiza as opções
+- **H3:** A LCA organiza as opções
 - Rede, regras, custo e condições são colocados lado a lado em linguagem direta.
 - **H3:** O suporte não desaparece
 - Implantação, utilização, dúvidas e renovação seguem com uma pessoa de referência.
@@ -399,12 +399,12 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - Sim. A análise pode mapear contratos atuais, operação, custos e oportunidades de reorganização, respeitando prazos e regras vigentes.
 - Não. Mudanças podem ser planejadas por prioridade, vigência contratual e capacidade operacional.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -419,7 +419,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *eyebrow:* Seguros
 - *kicker:* Escolha com contexto. Continue com suporte.
 - **H1:** Coberturas explicadas para proteger o que importa.
-- A APSS ajuda a ler riscos, limites, franquias, assistências e exclusões antes de comparar propostas.
+- A LCA ajuda a ler riscos, limites, franquias, assistências e exclusões antes de comparar propostas.
 - Seguro não é uma lista de itens. É uma resposta para riscos concretos.
 
 ### Dobra: `section`
@@ -446,17 +446,17 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** O que muda de uma proposta para outra
 - Duas apólices com nomes parecidos podem responder de formas diferentes. A comparação precisa entrar nos detalhes.
 - **H3:** Riscos cobertos
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Limites máximos de indenização
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Franquias e participações
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Exclusões relevantes
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Assistências e serviços
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Procedimentos em caso de sinistro
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 
 ### Dobra: `section service-process`
 
@@ -465,7 +465,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Três momentos. Uma conversa que continua.
 - **H3:** Você conta o cenário
 - Os documentos variam conforme o tipo de seguro. O consultor indica somente o necessário para cotar com precisão.
-- **H3:** A APSS organiza as opções
+- **H3:** A LCA organiza as opções
 - Rede, regras, custo e condições são colocados lado a lado em linguagem direta.
 - **H3:** O suporte não desaparece
 - Implantação, utilização, dúvidas e renovação seguem com uma pessoa de referência.
@@ -478,14 +478,14 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - As condições finais são sempre as da proposta e do contrato vigente.
 - Não necessariamente. Limites, franquias, exclusões, serviços e critérios de aceitação podem mudar bastante.
 - Sim, conforme o tipo de risco, a disponibilidade das seguradoras e as condições de contratação.
-- Não. A regulação e a decisão cabem à seguradora conforme a apólice. A APSS pode orientar o envio e o acompanhamento documental.
+- Não. A regulação e a decisão cabem à seguradora conforme a apólice. A LCA pode orientar o envio e o acompanhamento documental.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -527,17 +527,17 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Leia além do valor da parcela
 - Parcela inicial não conta toda a história. O plano precisa ser entendido até o fim.
 - **H3:** Valor da carta de crédito
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Prazo total e reajuste
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Taxa de administração
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Fundo de reserva e seguros quando previstos
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Regras de sorteio e lance
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 - **H3:** Condições de utilização do crédito
-- Este ponto entra na leitura da APSS antes da recomendação.
+- Este ponto entra na leitura da LCA antes da recomendação.
 
 ### Dobra: `section service-process`
 
@@ -546,7 +546,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Três momentos. Uma conversa que continua.
 - **H3:** Você conta o cenário
 - A primeira conversa serve para verificar se o consórcio combina com o prazo e a capacidade financeira do cliente.
-- **H3:** A APSS organiza as opções
+- **H3:** A LCA organiza as opções
 - Rede, regras, custo e condições são colocados lado a lado em linguagem direta.
 - **H3:** O suporte não desaparece
 - Implantação, utilização, dúvidas e renovação seguem com uma pessoa de referência.
@@ -561,12 +561,12 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - A estrutura normalmente não usa juros como um financiamento, mas possui taxa de administração e pode incluir outros encargos previstos no contrato.
 - Sim. O crédito e as parcelas podem ser reajustados conforme o índice e as regras do grupo descritas no contrato.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -581,7 +581,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *eyebrow:* Operadoras
 - *kicker:* Marca conhecida não basta
 - **H1:** A rede, as regras e a rotina precisam encaixar no seu cenário.
-- A APSS compara opções disponíveis sem transformar quantidade de logos em recomendação automática.
+- A LCA compara opções disponíveis sem transformar quantidade de logos em recomendação automática.
 
 ### Dobra: `section`
 
@@ -637,16 +637,16 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *kicker:* Compare com contexto
 - **H2:** A mesma marca pode ter produtos muito diferentes.
 - Há opções empresariais a partir de 2 vidas com CNPJ ativo. A regra final varia conforme operadora, produto e região e é confirmada antes da proposta.
-- Em muitos casos, não. Pode existir portabilidade, redução ou isenção conforme o contrato atual, o novo produto e as regras aplicáveis. A APSS analisa isso antes da troca.
+- Em muitos casos, não. Pode existir portabilidade, redução ou isenção conforme o contrato atual, o novo produto e as regras aplicáveis. A LCA analisa isso antes da troca.
 - A análise comparativa costuma sair em até 48 horas depois que recebemos os dados necessários. A implantação depende da operadora e da documentação.
 - Sim. O atendimento pode ser feito por WhatsApp e videochamada. A escolha considera as opções e a rede disponíveis na região da empresa.
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -654,22 +654,22 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 
 ---
 
-## /a-apss — A APSS
+## /a-lca — A LCA
 
 ### Dobra: `about-hero`
 
-- *eyebrow:* A APSS
+- *eyebrow:* A LCA
 - *kicker:* Consultoria próxima. Processo organizado.
 - **H1:** O benefício pode ser complexo. O atendimento não precisa ser.
-- Há mais de 12 anos, a APSS ajuda empresas e famílias a escolher, implantar e acompanhar saúde, seguros e benefícios com mais clareza.
+- Há mais de 12 anos, a LCA ajuda empresas e famílias a escolher, implantar e acompanhar saúde, seguros e benefícios com mais clareza.
 - “O cliente precisa de uma pessoa responsável por continuar a conversa — não de mais um protocolo.”
 
 ### Dobra: `section`
 
-- *eyebrow:* Por que a APSS existe
+- *eyebrow:* Por que a LCA existe
 - *kicker:* Menos distância entre contratar e usar
 - **H2:** Uma corretora feita para não perder a história.
-- A APSS transforma termos, tabelas e intermediários em uma conversa mais clara. O trabalho começa na comparação, mas o valor aparece quando surge uma dúvida, uma movimentação ou uma renovação.
+- A LCA transforma termos, tabelas e intermediários em uma conversa mais clara. O trabalho começa na comparação, mas o valor aparece quando surge uma dúvida, uma movimentação ou uma renovação.
 - **H3:** Escutar
 - Entender o contexto antes de abrir qualquer tabela.
 - **H3:** Organizar
@@ -697,12 +697,12 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
   - × Sumir depois da assinatura
   - × Recomeçar o atendimento do zero
 
-### Dobra: `analysis-section apss-page-analysis`
+### Dobra: `analysis-section lca-page-analysis`
 
 - *eyebrow:* Próximo passo
 - *kicker:* Comece pelo seu cenário
 - **H2:** Uma análise clara, sem pressão.
-- Conte o que precisa melhorar. A APSS organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
+- Conte o que precisa melhorar. A LCA organiza as informações, compara as possibilidades e continua a conversa pelo WhatsApp.
 - Leva cerca de 30 segundos
 - **H2:** Conte o seu cenário
 - Um consultor continua a conversa no WhatsApp.
@@ -717,7 +717,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - *eyebrow:* Política de Privacidade
 - *kicker:* Transparência também vale para os seus dados
 - **H1:** Informação clara sobre coleta, uso e direitos.
-- Entenda quais informações podem ser tratadas pela APSS, para quê e como entrar em contato.
+- Entenda quais informações podem ser tratadas pela LCA, para quê e como entrar em contato.
 
 ### Dobra: `section`
 
@@ -725,7 +725,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H2:** Última atualização: 9 de agosto de 2026
 - Esta política se aplica aos dados enviados por este site e aos contatos iniciados a partir dele.
 - **H3:** Escopo
-- Esta política descreve o tratamento de dados pessoais realizado pela APSS por meio deste site e dos contatos iniciados a partir dele.
+- Esta política descreve o tratamento de dados pessoais realizado pela LCA por meio deste site e dos contatos iniciados a partir dele.
 - **H3:** Dados coletados
 - O formulário solicita nome, WhatsApp, cidade/estado e o tipo de solução procurada. Não envie informações médicas detalhadas no contato inicial.
 - **H3:** Finalidades
@@ -733,7 +733,7 @@ O layout antigo foi descartado: aqui está apenas o conteúdo.
 - **H3:** Fundamentos
 - O tratamento ocorre conforme a hipótese legal aplicável, incluindo consentimento e procedimentos preliminares relacionados a uma contratação solicitada pelo titular.
 - **H3:** Compartilhamento
-- As informações podem ser compartilhadas com operadoras, seguradoras, administradoras e parceiros quando isso for necessário para cotação, proposta ou contratação. A APSS não vende dados pessoais.
+- As informações podem ser compartilhadas com operadoras, seguradoras, administradoras e parceiros quando isso for necessário para cotação, proposta ou contratação. A LCA não vende dados pessoais.
 - **H3:** Armazenamento e segurança
 - Os dados são mantidos pelo período necessário às finalidades informadas e às obrigações aplicáveis, com medidas para reduzir acesso, perda ou divulgação indevida.
 - **H3:** Direitos do titular

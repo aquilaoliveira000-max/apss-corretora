@@ -1,6 +1,6 @@
-# APSS Corretora — Site institucional
+# LCA Corretora — Site institucional
 
-Landing page estática (HTML/CSS/JS puro, sem build) da APSS Corretora — planos de saúde, odontológico, vida em grupo, benefícios corporativos, seguros e consórcio.
+Landing page estática (HTML/CSS/JS puro, sem build) da LCA Corretora — planos de saúde, odontológico, vida em grupo, benefícios corporativos, seguros e consórcio.
 
 ## Estrutura
 

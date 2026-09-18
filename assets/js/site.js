@@ -68,9 +68,9 @@
 })();
 
 (() => {
-  const pageNames = {"inicio":"APSS Corretora de Seguros","plano-de-saude-empresarial":"Plano de saúde empresarial | APSS","plano-de-saude-senior":"Plano de saúde 50+ | APSS","plano-odontologico":"Plano odontológico | APSS","seguro-de-vida-em-grupo":"Seguro de vida em grupo | APSS","beneficios-corporativos":"Benefícios corporativos | APSS","seguros":"Seguros | APSS","consorcio":"Consórcio | APSS","operadoras":"Operadoras | APSS","a-apss":"A APSS | APSS","politica-de-privacidade":"Política de Privacidade | APSS"};
-  const home = document.querySelector('.apss-home-page');
-  const routePages = [...document.querySelectorAll('.apss-route-page')];
+  const pageNames = {"inicio":"LCA Corretora de Seguros","plano-de-saude-empresarial":"Plano de saúde empresarial | LCA","plano-de-saude-senior":"Plano de saúde 50+ | LCA","plano-odontologico":"Plano odontológico | LCA","seguro-de-vida-em-grupo":"Seguro de vida em grupo | LCA","beneficios-corporativos":"Benefícios corporativos | LCA","seguros":"Seguros | LCA","consorcio":"Consórcio | LCA","operadoras":"Operadoras | LCA","a-lca":"A LCA | LCA","politica-de-privacidade":"Política de Privacidade | LCA"};
+  const home = document.querySelector('.lca-home-page');
+  const routePages = [...document.querySelectorAll('.lca-route-page')];
   const known = new Set(routePages.map((page) => page.dataset.route));
   const homeTargets = new Set(['inicio','solucoes','como-funciona','analise']);
   const solutionRoutes = new Set([
@@ -128,7 +128,7 @@
   }
   function navigate(route){
     const slug = normalizeSlug(route);
-    history.pushState({apssRoute:slug},'',slug === 'inicio' ? '#inicio' : '#'+slug);
+    history.pushState({lcaRoute:slug},'',slug === 'inicio' ? '#inicio' : '#'+slug);
     show(slug);
   }
 
@@ -144,20 +144,20 @@
     const contact = event.target.closest('[data-contact]');
     if(contact){
       event.preventDefault();
-      contact.closest('.apss-route-page')?.querySelector('.apss-page-analysis')?.scrollIntoView({behavior:'smooth',block:'start'});
+      contact.closest('.lca-route-page')?.querySelector('.lca-page-analysis')?.scrollIntoView({behavior:'smooth',block:'start'});
       return;
     }
     const inner = event.target.closest('[data-inner-anchor]');
     if(inner){
       event.preventDefault();
-      inner.closest('.apss-route-page')?.querySelector(inner.getAttribute('href'))?.scrollIntoView({behavior:'smooth',block:'start'});
+      inner.closest('.lca-route-page')?.querySelector(inner.getAttribute('href'))?.scrollIntoView({behavior:'smooth',block:'start'});
       return;
     }
     const anchor = event.target.closest('a[href^="#"]');
     if(anchor){
       const id = anchor.getAttribute('href').slice(1);
       if(homeTargets.has(id) && home.classList.contains('is-hidden')){
-        event.preventDefault(); history.pushState({apssRoute:'inicio'},'', '#'+id); show('inicio',id);
+        event.preventDefault(); history.pushState({lcaRoute:'inicio'},'', '#'+id); show('inicio',id);
       }
     }
   }, true);
@@ -167,7 +167,7 @@
     if(!form) return;
     event.preventDefault(); event.stopImmediatePropagation();
     const data = new FormData(form);
-    const message = ['Olá, quero solicitar uma análise gratuita com a APSS.','Nome: '+data.get('nome'),'Interesse: '+data.get('servico'),'Cidade/UF: '+data.get('cidade'),'WhatsApp: '+data.get('whatsapp')].join('\n');
+    const message = ['Olá, quero solicitar uma análise gratuita com a LCA.','Nome: '+data.get('nome'),'Interesse: '+data.get('servico'),'Cidade/UF: '+data.get('cidade'),'WhatsApp: '+data.get('whatsapp')].join('\n');
     window.open('https://wa.me/5521965869437?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');
   }, true);
 
@@ -230,8 +230,8 @@
   /* 1. Revelação progressiva ------------------------------------
      Os atributos são adicionados aqui e não no HTML: sem JS a
      página continua inteira visível. */
-  const home = document.querySelector('.apss-home');
-  const scopes = [...document.querySelectorAll('.apss-home, .apss-route-page .page-main')];
+  const home = document.querySelector('.lca-home');
+  const scopes = [...document.querySelectorAll('.lca-home, .lca-route-page .page-main')];
   if (home && !reduced && supportsIO) {
     const groups = [
       '.operator-cloud-title',
